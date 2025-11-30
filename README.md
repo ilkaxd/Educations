@@ -48,7 +48,7 @@
           <td>Яндекс Практикум</td>
           <td><a href="https://praktikum.yandex.ru/middle-python/" target="_blank">Мидл Python-разработчик</a></td>
           <td>04.2025</td>
-          <td>-</td>
+          <td>11.2025</td>
           <td><a href="https://github.com/ilkaxd/Yandex-Practicum-Middle-Python-Developer?tab=readme-ov-file" target="_blank">Ссылка</a></td>
         </tr>
       </tbody>
