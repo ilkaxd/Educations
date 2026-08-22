@@ -54,10 +54,10 @@
         <tr>
           <td>5</td>
           <td>Яндекс Практикум</td>
-          <td><a href="https://praktikum.yandex.ru/middle-python/" target="_blank">DevOps для эксплуатации и разработки</a></td>
+          <td><a href="https://practicum.yandex.ru/devops/" target="_blank">DevOps для эксплуатации и разработки</a></td>
           <td>05.2026</td>
           <td>-</td>
-          <td><a href="https://github.com/ilkaxd/Yandex-Practicum-Middle-Python-Developer" target="_blank">Ссылка</a></td>
+          <td><a href="https://github.com/ilkaxd/Yandex-Practicum-DevOps" target="_blank">Ссылка</a></td>
         </tr>
       </tbody>
     </table>
