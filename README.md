@@ -49,7 +49,15 @@
           <td><a href="https://praktikum.yandex.ru/middle-python/" target="_blank">Мидл Python-разработчик</a></td>
           <td>04.2025</td>
           <td>11.2025</td>
-          <td><a href="https://github.com/ilkaxd/Yandex-Practicum-Middle-Python-Developer?tab=readme-ov-file" target="_blank">Ссылка</a></td>
+          <td><a href="https://github.com/ilkaxd/Yandex-Practicum-Middle-Python-Developer" target="_blank">Ссылка</a></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Яндекс Практикум</td>
+          <td><a href="https://praktikum.yandex.ru/middle-python/" target="_blank">DevOps для эксплуатации и разработки</a></td>
+          <td>05.2026</td>
+          <td>-</td>
+          <td><a href="https://github.com/ilkaxd/Yandex-Practicum-Middle-Python-Developer" target="_blank">Ссылка</a></td>
         </tr>
       </tbody>
     </table>
